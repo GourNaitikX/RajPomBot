@@ -6,8 +6,8 @@ const { MongoClient } = require('mongodb');
 // CONFIGURATION & SETUP
 // ==========================================
 // Railway Environment Variables fetch karega, warna default use karega
-const API_TOKEN = process.env.BOT_TOKEN || '8730894051:AAG0yM02-4tf2itI7__hIbK7vhQ7NRQwgho';
-const ADMIN_ID = process.env.ADMIN_ID || '5291409360';
+const API_TOKEN = process.env.BOT_TOKEN || '8710207047:AAGd692mWcXeHDZJ4uNhkaWG1_vxYjdBv74';
+const ADMIN_ID = process.env.ADMIN_ID || '8218080024';
 const MONGO_URL = process.env.MONGO_URL; // Railway ka MongoDB URL
 
 if (!MONGO_URL) {
